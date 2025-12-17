@@ -6,7 +6,8 @@ import { Heart, Home, ShoppingCart, ShoppingCartIcon } from "lucide-react";
 const Navbar = () => {
   return (
     <div className="flex items-center justify-between border-b border-gray-200 pb-4">
-      <div>
+      {/* LEFT */}
+      <div className="mx-auto sm:mx-0">
         <Link href="/" className="flex items-center">
           <Image
             src="/logo.png"
@@ -18,7 +19,8 @@ const Navbar = () => {
           <p className="text-md font-medium tracking-wider">TRENDS</p>
         </Link>
       </div>
-      <div className="flex items-center justify-between gap-4">
+      {/* RIGHT */}
+      <div className="hidden sm:flex items-center justify-between gap-4">
         <Searchbar />
         <Link href="/">
           <Home className="w-4 h-4 text-gray-700" />
